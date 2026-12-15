@@ -5,7 +5,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Nginx%20Alpine-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS EC2](https://img.shields.io/badge/AWS-EC2%20Linux-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 
-A version-controlled DevOps project created for **Elevate Labs DevOps Internship – Task 4**, demonstrating Git best practices including multi-branch isolation (`main`, `dev`, `feature/*`), Pull Request reviews, semantic release tagging (`v1.0.0`), `.gitignore` repository hygiene, and Markdown documentation.
+A version-controlled DevOps project created for demonstrating Git best practices including multi-branch isolation (`main`, `dev`, `feature/*`), Pull Request reviews, semantic release tagging (`v1.0.0`), `.gitignore` repository hygiene, and Markdown documentation.
 
 ---
 
