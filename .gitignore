@@ -1,0 +1,21 @@
+# Secrets & Keys
+.env
+*.pem
+*.key
+secrets/
+
+# Logs & Temporary Files
+*.log
+tmp/
+
+# OS & Vi Editor Swap Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Infrastructure & Build Artifacts
+.terraform/
+*.tfstate
+*.tfstate.backup
+node_modules/
